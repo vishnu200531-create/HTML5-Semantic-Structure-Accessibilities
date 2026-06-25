@@ -1,0 +1,55 @@
+# HTML5 Semantic Structure & Accessibility Portfolio
+
+A multi-page personal portfolio website built with a strict focus on modern semantic HTML5 structures, Search Engine Optimization (SEO) fundamentals, and Web Content Accessibility Guidelines (WCAG).
+
+## 🚀 Live Score Goal
+- **Lighthouse Accessibility Score:** 100/100
+- **Lighthouse SEO Score:** 100/100
+
+---
+
+## 🛠️ Key Features & Accessibility Implementations
+
+### 1. Modern Semantic HTML5 Architecture
+Instead of generic container layout divs (`<div>`), the project utilizes native HTML5 landmark tags to organize the document logic naturally for search crawlers and screen readers:
+* `<header>` & `<footer>` for universal branding and metadata disclosures.
+* `<nav>` for main site architecture links.
+* `<main>` to isolate unique core contents per page view.
+* `<section>` & `<article>` to bucket self-contained projects or modular elements.
+* `<time>` to serve structured calendar data seamlessly.
+
+### 2. High-Utility Accessibility (WCAG Compliance)
+* **Skip Navigation Links:** Includes a hidden structural "Skip to main content" mechanism at the top of every document, allowing pure-keyboard utilities to bypass global navigation blocks.
+* **WAI-ARIA Attributes:** Employs explicit contextual labels like `aria-label`, `aria-labelledby`, and `aria-current="page"` to guide screen reader focus states perfectly.
+* **Accessible Inputs:** Every text and area input in the contact deck features an explicitly bound structural `<label>` linked via matching structural IDs (`for` and `id` tags).
+
+### 3. SEO Optimization Meta Strategy
+* Features individual dynamic `<title>` blocks configuration across distinct URLs.
+* High-density `<meta name="description">` blocks custom tailored to page content.
+* Embedded viewport parameters to ensure structural responsiveness layout matching on modern mobile displays.
+
+---
+
+## 📂 Project Structure
+
+```text
+├── index.html     # Homepage featuring hero introduction & featured work grid
+├── about.html     # Profile page with modular skill charts & timeline components
+├── contact.html   # Fully keyboard-navigable and validated communication form
+└── README.md      # Project documentation, execution blueprint, and architecture logs
+```
+
+---
+
+## 💻 Local Setup Instruction
+
+1. **Clone the project assets:**
+   ```bash
+   git clone https://github.com
+   ```
+2. **Navigate into the direct working directory:**
+   ```bash
+   cd portfolio-semantic-html
+   ```
+3. **Launch the project files:**
+   Open `index.html` directly in any standard internet web browser, or launch it utilizing an automated local testing utility like the VS Code **Live Server** extension.
